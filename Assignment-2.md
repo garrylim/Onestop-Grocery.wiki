@@ -269,5 +269,7 @@ this is the create, save, update, delete demo
 ![store](https://user-images.githubusercontent.com/40072417/222310310-997668e6-f24e-45a5-9aa9-1acce95c1c18.gif)
 
 
+
 This is the search bar demo.
+
 ![search](https://user-images.githubusercontent.com/40072417/222310363-76515dbe-3d62-41ec-85bd-12a1f4d9ef0d.gif)
